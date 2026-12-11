@@ -1,6 +1,8 @@
 <p align="center"> <img src=“https://capsule-render.vercel.app/api?type=waving&height=100&color=gradient&section=header&reversal=true&text=Hello%21+Salut%21+Sali%21&textBg=false&fontSize=70&fontAlign=50&fontAlignY=50&animation=fadeIn&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60”/>
 </p>
 
+![Header](https://capsule-render.vercel.app/api?type=waving&height=100&color=gradient&section=header&reversal=true&text=Hello%21+Salut%21+Sali%21&textBg=false&fontSize=70&fontAlign=50&fontAlignY=50&animation=fadeIn&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60)
+
 <h1 align="center">
   I remove friction from product, engineering, and operational teams across organizations and international borders.
 </h1>
@@ -41,7 +43,7 @@ Based in the New York City area, I bring **years of experience** operating at th
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="45" height="45" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original-wordmark.svg" alt="Python" width="45" height="45" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="45" height="45" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" alt=“Amazon Web Services” width="45" height="45" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg" alt=“Amazon Web Services” width="45" height="45" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" width="45" height="45" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="45" height="45" />
 </p>
