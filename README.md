@@ -2,9 +2,9 @@
 
 ![Header](https://capsule-render.vercel.app/api?type=waving&height=100&color=gradient&section=header&reversal=true&text=Hello%21+Salut%21+Sali%21&textBg=false&fontSize=70&fontAlign=50&fontAlignY=50&animation=fadeIn&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60)
 
-<h1>
+<h2>
   I remove friction from product, engineering, and operational teams across organizations and international borders.
-</h1>
+</h2>
 
 <p>
   <strong>Engineering & Operations Leader • Digital Ecosystem Steward • Builder</strong>
