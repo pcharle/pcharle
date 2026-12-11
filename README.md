@@ -1,21 +1,20 @@
+<div align="center">
+
 ![Header](https://capsule-render.vercel.app/api?type=waving&height=100&color=gradient&section=header&reversal=true&text=Hello%21+Salut%21+Sali%21&textBg=false&fontSize=70&fontAlign=50&fontAlignY=50&animation=fadeIn&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60)
 
-<h1 align="center">
+<h1>
   I remove friction from product, engineering, and operational teams across organizations and international borders.
 </h1>
 
-<p align="center">
+<p>
   <strong>Engineering & Operations Leader • Digital Ecosystem Steward • Builder</strong>
 </p>
 
-<p align="center">
-  <a href="https://linkedin.com/in/philippecharles”>
-    <img src="https://img.shields.io/badge/linkedin-blue?style=for-the-badge&logo=InVision&logoColor=white" alt="LinkedIn" />
-  </a>
-</p>
-
 [![LinkedIn](https://img.shields.io/badge/linkedin-blue?style=for-the-badge&logo=InVision&logoColor=white)](https://www.linkedin.com/in/philippecharles/)
+
 <br />
+
+</div>
 
 ### 👋 About Me
 
