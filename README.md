@@ -1,6 +1,3 @@
-<p align="center"> <img src=“https://capsule-render.vercel.app/api?type=waving&height=100&color=gradient&section=header&reversal=true&text=Hello%21+Salut%21+Sali%21&textBg=false&fontSize=70&fontAlign=50&fontAlignY=50&animation=fadeIn&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60”/>
-</p>
-
 ![Header](https://capsule-render.vercel.app/api?type=waving&height=100&color=gradient&section=header&reversal=true&text=Hello%21+Salut%21+Sali%21&textBg=false&fontSize=70&fontAlign=50&fontAlignY=50&animation=fadeIn&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60)
 
 <h1 align="center">
@@ -17,6 +14,7 @@
   </a>
 </p>
 
+[![LinkedIn](https://img.shields.io/badge/linkedin-blue?style=for-the-badge&logo=InVision&logoColor=white)](https://www.linkedin.com/in/philippecharles/)
 <br />
 
 ### 👋 About Me
