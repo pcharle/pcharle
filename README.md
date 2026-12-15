@@ -3,7 +3,7 @@
 ![Header](https://capsule-render.vercel.app/api?type=waving&height=100&color=gradient&section=header&reversal=true&text=Hello%21+Salut%21+Sali%21&textBg=false&fontSize=70&fontAlign=50&fontAlignY=50&animation=fadeIn&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60)
 
 <h2>
-  I remove friction from product, engineering, and operational teams across organizations and international borders.
+  I serve as cross-functional connective tissue, removing friction from product, engineering, and operational teams across organizations and international borders.
 </h2>
 
 <p>
@@ -18,7 +18,7 @@
 
 ### 👋 About Me
 
-Based in the New York City area, I bring **years of experience** operating at the intersection of **entertainment, media, and global technology**. My work focuses on scaling complex international digital supply chains, driving industry-wide metadata and interoperability standards, and bridging the gap between business strategy, technical architecture, and global operations.
+Based in the New York City area, I bring **years of experience** operating at the intersection of **entertainment, media, global technology / engineering, & global operations**. My work focuses on both scaling and sunsetting complex international digital supply chains, driving industry-wide metadata and interoperability standards, and bridging the gap between business strategy, technical architecture, and global operations.
 
 *(Note: Because much of my enterprise leadership work is confidential, this repository serves as a sandbox for personal web projects, scripts, and technical exploration.)*
 
