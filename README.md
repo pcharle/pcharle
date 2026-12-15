@@ -18,7 +18,7 @@
 
 ### 👋 About Me
 
-Based in the New York City area, I bring **years of experience** operating at the intersection of **entertainment, media, global technology / engineering, & global operations**. My work focuses on both scaling and sunsetting complex international digital supply chains, driving industry-wide metadata and interoperability standards, and bridging the gap between business strategy, technical architecture, and global operations.
+Based in the New York City area, I bring **years of experience** operating at the intersection of **entertainment, media, global technology / engineering, & global operations**. My work focuses on both strategic scaling and sunsetting complex international digital supply chains, driving industry-wide metadata and interoperability standards, and bridging the gap between business strategy, technical architecture, and global operations.
 
 *(Note: Because much of my enterprise leadership work is confidential, this repository serves as a sandbox for personal web projects, scripts, and technical exploration.)*
 
