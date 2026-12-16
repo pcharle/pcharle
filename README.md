@@ -1,6 +1,6 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&height=120&color=0:0f2027,50:203a43,100:2c5364&fontColor=ffffff&section=header&reversal=true&text=Hello%21+Salut%21+Sali%21&textBg=false&fontSize=55&fontAlign=50&fontAlignY=50&animation=fadeIn&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60)
+![Header](https://capsule-render.vercel.app/api?type=waving&height=120&color=auto&fontColor=ffffff&section=header&reversal=true&text=Hello%21+Salut%21+Sali%21&textBg=false&fontSize=55&fontAlign=50&fontAlignY=50&animation=fadeIn&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60)
 
 <h3>
   I serve as cross-functional connective tissue, removing friction from product, engineering, and operational teams across organizations and international borders.
