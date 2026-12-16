@@ -18,18 +18,19 @@
 
 ### 👋 About Me
 
-Based in the New York City area, I bring **years of experience** operating at the intersection of **entertainment, media, global technology / engineering, & global operations**. My work focuses on both strategic scaling and sunsetting complex international digital supply chains, driving industry-wide metadata and interoperability standards, and bridging the gap between business strategy, technical architecture, and global operations.
+Based in the New York City area, I bring **18+ years of experience** operating at the intersection of **entertainment, media, technology / engineering, & global operations**. My work focuses on both strategic scaling and sunsetting complex international digital supply chains, driving industry-wide metadata and interoperability standards, and bridging the gap between business strategy, technical architecture, and global operations.
 
-*(Note: Because much of my enterprise leadership work is confidential, this repository serves as a sandbox for personal web projects, scripts, and technical exploration.)*
+> **Note:** Because much of my enterprise leadership work is confidential, this repository serves as a sandbox for personal web projects, scripts, and technical exploration.)
 
 ---
 
 ### 🔧 Core Competencies & Credentials
 
-* **Enterprise Leadership & Governance:** Certified **PMP** (Project Management Professional) & **ITIL** practitioner experienced in leading cross-regional operations across North America and Europe.
-* **Data & Technical Fluency:** Hands-on background in **navigating multiple AI tools**, **Software Development**, **SQL**, **Python**, **HTML5/CSS3/JavaScript**, relational data modeling, and QA governance workflows.
-* **Domain Foundation:** Dual academic foundation in **Computer Science & Music**, combining rigorous systems engineering with deep fluency in digital media ecosystems and industry standards.
-* **Global Communication:** Native English speaker with professional working proficiency in **French** and **Haitian Creole** (and actively building **Spanish** and **Portuguese**).
+| Enterprise Leadership & Governance | Technical & Domain Fluency |
+| :--- | :--- |
+| **Global Digital Supply Chain:** Strategic scaling and orderly sunsetting of complex international supply chains across North America and Europe. | **Software & Data Engineering:** Hands-on fluency in SQL, Python, HTML5/CSS3/JavaScript, relational data modeling, and AI-assisted workflows. |
+| **Program Governance (PMP & ITIL):** Certified Project Management Professional and ITIL practitioner driving cross-functional alignment and QA governance. | **Academic Foundation (CS & Music):** Dual degree combining rigorous systems engineering with deep fluency in digital media ecosystems. |
+| **Multilingual Communication:** Native English with professional proficiency in French and Haitian Creole, plus working Spanish and Portuguese. | **Industry Interoperability:** Deep expertise in metadata standards, partner integrations, and cross-organizational technical architecture. |
 
 ---
 
@@ -40,7 +41,7 @@ Based in the New York City area, I bring **years of experience** operating at th
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="45" height="45" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original-wordmark.svg" alt="Python" width="45" height="45" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="45" height="45" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg" alt=“Amazon Web Services” width="45" height="45" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg" alt=“AWS (Amazon Web Services)” width="45" height="45" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" width="45" height="45" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="45" height="45" />
 </p>
